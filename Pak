@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Friend Search</title>
+</head>
+<body>
+
+<h1>Friend Search Database</h1>
+
+<input type="text" id="nameInput" placeholder="Enter a name">
+<button onclick="searchName()">Search</button>
+
+<p id="result"></p>
+
+<script>
+function searchName() {
+    let name = document.getElementById("nameInput").value;
+    let result = document.getElementById("result");
+
+    if (name.toLowerCase() === "senuda ananda") {
+        result.innerHTML =
+        "WARNING: Senuda Ananda has been arrested for stalking an unbelievable number of girls on Snapchat.";
+    } else {
+        result.innerHTML =
+        name + " was not found in the Friend Search Database.";
+    }
+}
+</script>
+
+</body>
+</html>
